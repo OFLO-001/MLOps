@@ -1,0 +1,1 @@
+[![Pytest CI](https://github.com/lotfibenabdelaziz/Pytest-CI-GithubACTION/actions/workflows/testing-ci.yml/badge.svg)](https://github.com/lotfibenabdelaziz/Pytest-CI-GithubACTION/actions/workflows/testing-ci.yml)
