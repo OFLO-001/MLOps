@@ -1,15 +1,17 @@
+#workflow name
 name: Pytest CI
 
 on:
+  #evenets that trigger the workflow
   push:
     branches: [ main ]
   pull_request:
     branches: [ main ]
-
+#jobs that the workflow can run
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
-
+#    steps that the job contains
     steps:
       - name: 📥 Checkout code
         uses: actions/checkout@v3

@@ -1,4 +1,4 @@
-.PHONY: install test format lint all
+#.PHONY: install test format lint all
 
 install:
 	python -m pip install --upgrade pip
